@@ -1,0 +1,5 @@
+--- a/cart.py
++++ b/cart.py
+@@ def total_cents(items):
+-    return sum(i.price_cents * i.quantity for i in items)
++    return sum(i.price_cents for i in items)

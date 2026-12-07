@@ -13,6 +13,7 @@ Walkthrough: [Claude Agents as Terraform: Create, Change and Destroy an Agent Wi
 | `main.tf` | The skill, the environment and the agent |
 | `outputs.tf` | The IDs Terraform created, and the agent's version |
 | `skills/pr-description/SKILL.md` | The skill the agent uses: how to write a pull request description |
+| `examples/cart.diff` | A small diff with a bug, to send the agent in a test session |
 
 ## Run it
 
